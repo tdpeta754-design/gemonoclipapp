@@ -1,0 +1,6 @@
+{
+  "name": "Geminiclip",
+  "description": "Nền tảng Google AI chuyên hỗ trợ tạo video, hình ảnh và kịch bản thương mại điện tử tự động từ link sản phẩm hoặc hình ảnh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
